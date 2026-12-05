@@ -6,6 +6,8 @@
 
 [randpixo.com](https://randpixo.com)의 하위 서비스로, 퍼즐 게임은 [AI-Game-Factory](https://github.com/yjspheal/ai-game-factory) 저장소에 있습니다.
 
+<img src="screenshot.png" width="300" alt="K-근무일 계산기 화면">
+
 ## 기능
 
 - 두 날짜 사이의 근무일·공휴일·주말 일수 계산
